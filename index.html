@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- ^ favicon -->
+  <link rel="shortcut icon" href="./images/favIcon.jpg" type="image/x-icon">
+  <!-- ^ main css file -->
+  <link rel="stylesheet" href="./css/style.css" />
+  <title>To-Do List</title>
+</head>
+
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>📝 My Tasks</h1>
+      <button class="theme-toggle" id="themeToggle">
+        <span id="themeIcon">🌑</span>
+      </button>
+    </div>
+
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="🔍 Search tasks..." />
+    </div>
+
+    <div class="input-section">
+      <div class="input-wrapper">
+        <input type="text" id="todoInput" placeholder="Add a new task..." />
+      </div>
+
+      <div class="priority-selector" id="prioritySelector">
+        <button class="priority-btn high" data-priority="high">
+          🔴 High
+        </button>
+        <button class="priority-btn medium active" data-priority="medium">
+          🟡 Medium
+        </button>
+        <button class="priority-btn low" data-priority="low">🟢 Low</button>
+      </div>
+
+      <button class="add-btn" id="addBtn">Add Task</button>
+
+      <button class="update-btn d-none" id="updateBtn">Update Task</button>
+
+      <div class="error-message d-none" id="errorMessage">
+        Enter a valid task name. It should start with a letter and be at least 3 characters long. </div>
+    </div>
+
+    <ul class="todo-list" id="todoList">
+      <!-- <li class="todo-item priority-medium">
+          <div class="todo-content">
+            <div class="todo-text">check your email</div>
+            <span class="priority-badge medium">medium</span>
+          </div>
+          <div class="todo-actions">
+            <button class="btn btn-edit">Edit</button>
+            <button class="btn btn-delete">Delete</button>
+          </div>
+        </li> -->
+    </ul>
+  </div>
+  <!-- ^ main js file -->
+  <script src="./js/main.js"></script>
+  <!-- link sweetalert2 -->
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</body>
+
+</html>
